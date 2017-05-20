@@ -1,5 +1,3 @@
-## Product features
-
 The following `rules` are ready for work. If you're interested, please
 
 1. Set up an [`eslint-plugin` development environment][eslint-dev-env-url].
@@ -8,7 +6,7 @@ The following `rules` are ready for work. If you're interested, please
 4. Follow the [Contributor Covenant Code of Conduct][code-of-conduct-url].
 5. Achieve fame and glory!
 
-### Pending rules
+## Rules user story backlog
 
 | `options`        | Rule | Description|
 |:----------------:|:-----|:-----------|
@@ -32,8 +30,7 @@ The following `rules` are ready for work. If you're interested, please
 |  | [`require-array-items`](https://github.com/gregswindle/eslint-plugin-swagger-tools/issues/new?title=feat%28require-array-items%29%3A%20The%20%60items%60%20property%20is%20req...&labels[]=ESLint%3A%20Rule&labels[]=Status%3A%20Review%20Needed&labels[]=Type%3A%20Feature) | The `items` property is required for all schemas/definitions of type `array`. _(See [swagger-api/swagger-spec/issues/174](https://github.com/swagger-api/swagger-spec/issues/174))_  |
 |  | [`require-default-value`](https://github.com/gregswindle/eslint-plugin-swagger-tools/issues/new?title=feat%28require-default-value%29%3A%20Every%20place%20where%20a%20default...&labels[]=ESLint%3A%20Rule&labels[]=Status%3A%20Review%20Needed&labels[]=Type%3A%20Feature) | Every place where a default value can be provided, the default value must validate against the corresponding schema/definition. _(This is not handled by JSON Schema validators, at least not the one I am using, so we have to do this manually.  See [json-schema/JSON-Schema-Test-Suite/pull/67](https://github.com/json-schema/JSON-Schema-Test-Suite/pull/67))_  |
 |  | [`require-path-definition`](https://github.com/gregswindle/eslint-plugin-swagger-tools/issues/new?title=feat%28require-path-definition%29%3A%20For%20each%20API%20path%20parameter...&labels[]=ESLint%3A%20Rule&labels[]=Status%3A%20Review%20Needed&labels[]=Type%3A%20Feature) | For each API path parameter, all operations for the API path require corresponding path parameter definitions or the corresponding path parameter needs to be in the path's parameters.  |
-|  | [`unique-paths`](https://github.com/gregswindle/eslint-plugin-swagger-tools/issues/new?title=feat%28unique-paths%29%3A%20Each%20API%20%60path%60%20should%20be%20u...&labels[]=ESLint%3A%20Rule&labels[]=Status%3A%20Review%20Needed&labels[]=Type%3A%20Feature) | Each API `path` should be unique. _(For Swagger 1.2, this applies to both the Resource Listing and the API Declarations.  For all versions, being unique is both based on verbatim equality and equivalency.  Example: `/pets/{id}` and `/pets/{petId}` are equivalently the same but not the same verbatim.)_  |
-
+|  | [`require-unique-paths`](https://github.com/gregswindle/eslint-plugin-swagger-tools/issues/new?title=feat%28require-unique-paths%29%3A%20Each%20API%20%60path%60%20should%20be%20u...&labels[]=ESLint%3A%20Rule&labels[]=Status%3A%20Review%20Needed&labels[]=Type%3A%20Feature) | Each API `path` should be unique. _(For Swagger 1.2, this applies to both the Resource Listing and the API Declarations.  For all versions, being unique is both based on verbatim equality and equivalency.  Example: `/pets/{id}` and `/pets/{petId}` are equivalently the same but not the same verbatim.)_  |
 
 [code-of-conduct-url]: ./.github/CODE_OF_CONDUCT.md
 [eslint-dev-env-url]: http://eslint.org/docs/developer-guide/development-environment
